@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Cafetosa </title>
+    <link rel="stylesheet" href="cafeteria.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="inicio">
+          <img src="logo.png" alt="Logo Cafetosa" />
+          <h1>Cafeteria Cafetosa</h1>
+        </div>
+      </header>
+      <main>
+        <div class="SeccionPrincipal">
+          <h2>Bienvenido a cafetosa</h2>
+          <p>
+            la cafeteria de cafe mas cafetosa de todo cafititlan, nos encanta el cafe cafe y que la gente disgrute de nuestro cafe cafe
+          </p>
+        </div>
+
+        <h2 style="text-align: center; margin: 40px 0 30px 0;">Nuestros Cafés</h2>
+        <div class="imagenes">
+          <div class="producto-item">
+            <input type="checkbox" id="producto1" class="toggle-producto">
+            <label for="producto1" class="label-imagen">
+              <img src="1.png" alt="Café Especial 1" />
+            </label>
+            <div class="producto">Expreso cafe -granos cafes</div>
+          </div>
+          <div class="producto-item">
+            <input type="checkbox" id="producto2" class="toggle-producto">
+            <label for="producto2" class="label-imagen">
+              <img src="2.png" alt="Café Especial 2" />
+            </label>
+            <div class="producto">Capuchino cafe - cafe de la casa(de la vecina)</div>
+          </div>
+          <div class="producto-item">
+            <input type="checkbox" id="producto3" class="toggle-producto">
+            <label for="producto3" class="label-imagen">
+              <img src="3.png" alt="Café Especial 3" />
+            </label>
+            <div class="producto">Latte Vainilla - Suave y cafe</div>
+          </div>
+          <div class="producto-item">
+            <input type="checkbox" id="producto4" class="toggle-producto">
+            <label for="producto4" class="label-imagen">
+              <img src="4.png" alt="Café Especial 4" />
+            </label>
+            <div class="producto">Flat brown -clasico australiano</div>
+          </div>
+        </div>
+
+        <div class="datos">
+          <div class="nosotros">
+            <h4>Sobre de azucar</h4>
+            <p>
+              Desde la creación del café amarillo en el -500 d.c. Cafetosa ha estado vendiendo y produciendo su propio café naranja para el deleite de nuestros clientes.
+            </p>
+          </div>
+          <div class="contacto">
+            <h4>Preguntanos</h4>
+            <p>
+              Si tienen alguna duda sobre nuestro cafe azul no duden en llamnar o mandar un correo a nuestro cafe 
+              <strong>Email:</strong> a23300666@ceti.mx<br />
+              <strong>Telefono:</strong> 55-1234-5678<br />
+            </p>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <p>© 2026 cafetosa. con toda la intencion de monetizar</p>
+      </footer>
+    </div>
+    <script>
+      // Solo permite un desplegable abierto a la vez
+      const toggles = document.querySelectorAll('.toggle-producto');
+      
+      toggles.forEach(toggle => {
+        toggle.addEventListener('change', function() {
+          if (this.checked) {
+            // Si este checkbox se marca, desmarcar todos los otros
+            toggles.forEach(other => {
+              if (other !== this) {
+                other.checked = false;
+              }
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
